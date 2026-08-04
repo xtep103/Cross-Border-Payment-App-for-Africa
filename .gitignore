@@ -9,8 +9,6 @@ dist/
 **/dist/
 
 # Environment files
-.env
-**/.env
 
 # Logs
 *.log
@@ -21,9 +19,9 @@ npm-debug.log*
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 
 # KYC document uploads — keep directory, ignore contents
 uploads/kyc/*
 !uploads/kyc/.gitkeep
+config.bat
